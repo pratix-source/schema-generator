@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'dist', 'en', 'schema-generator', 'index.html'), 'utf8');
-const required = ['<title>Free JSON-LD Schema Generator | Pratix.io</title>', '<link rel="canonical" href="https://pratix.io/en/schema-generator" />', 'JSON-LD', 'schema', 'copy'];
+const required = ['<title>Free Schema Generator — JSON-LD Structured Data | Pratix.io</title>', '<link rel="canonical" href="https://www.pratix.io/en/schema-generator" />', 'JSON-LD', 'schema', 'copy', 'data-faq-jsonld="true"', 'FAQPage'];
 const missing = required.filter(x => !html.includes(x));
 if (missing.length) throw new Error(`Missing markers: ${missing.join(', ')}`);
 if ((html.match(/data-prerender-hreflang="true"/g) || []).length !== 2) throw new Error('Expected 2 hreflang links');
