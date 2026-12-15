@@ -4,11 +4,13 @@ const root = path.resolve(__dirname, '..');
 const source = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 const dist = path.join(root, 'dist');
 const origin = 'https://www.pratix.io';
-const metadata = { title: 'Free Schema Generator — JSON-LD Structured Data | Pratix.io', description: 'Free JSON-LD schema generator for structured data: create valid markup for rich results in your browser. No signup, no uploads, unlimited use.', route: '/en/schema-generator' };
+const metadata = { title: 'Free Schema Generator — JSON-LD Structured Data | Pratix.io', description: 'Generate JSON-LD structured data in your browser. Syntax and Schema.org vocabulary validity do not guarantee eligibility for a Google Search feature or a rich result.', route: '/en/schema-generator' };
 const faqs = [
-  { q: 'What is a schema generator?', a: 'A schema generator creates JSON-LD structured data that helps search engines understand your page and show rich results such as ratings, prices and FAQ snippets.' },
+  { q: 'What is a schema generator?', a: 'A schema generator creates JSON-LD structured data to describe a page. Valid syntax or Schema.org vocabulary does not guarantee that a search engine supports or displays a rich result.' },
+  { q: 'Does Google still show FAQ rich results?', a: 'Google stopped showing FAQ rich results in Search from May 7, 2026. FAQPage remains a Schema.org type, but that does not mean it is eligible for a Google FAQ rich result.' },
   { q: 'Is this schema generator free?', a: 'Yes. The Pratix schema generator is completely free, needs no signup and has no usage limits.' },
   { q: 'Does my data leave the browser?', a: 'No. Everything runs locally in your browser, so your content is never uploaded to a server.' },
+  { q: 'Does valid markup guarantee a Google rich result?', a: 'No. Syntax and Schema.org vocabulary validity are separate from Google feature eligibility; Google may also choose not to display a supported rich result.' },
   { q: 'Which platforms are supported?', a: 'Any website works, with ready presets for Shopify, WooCommerce, Webflow, Wix, Squarespace and Magento.' },
   { q: 'How do I use the generated markup?', a: 'Copy the JSON-LD snippet and paste it into a script tag with type application/ld+json in your page head or body.' },
 ];
